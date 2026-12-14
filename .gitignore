@@ -1,0 +1,4 @@
+data/
+resultats/
+__pycache__/
+.DS_Store
